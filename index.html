@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="container">
+        <nav class="sidebar">
+            <div class="logo">StudyFlow</div>
+            <ul>
+                <li><a href="index.html" class="active"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+                <li><a href="flashcards.html"><i data-lucide="layers"></i> Flashcards</a></li>
+                <li><a href="timer.html"><i data-lucide="timer"></i> Focus Timer</a></li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <header>
+                <h1>Welcome back</h1>
+                <p>You've studied for <strong>12 days</strong> in a row. Keep it up!</p>
+            </header>
+
+            <div class="dashboard-grid">
+                <div class="card">
+                    <h3><i data-lucide="pen-tool"></i> Quick Study Note</h3>
+                    <textarea placeholder="Paste your lecture notes here to summarize..."></textarea>
+                    <button class="btn">Generate Summary</button>
+                </div>
+
+                <div class="card">
+                    <h3><i data-lucide="target"></i> Today's Goal</h3>
+                    <div class="progress-bar-bg">
+                        <div class="progress-fill" style="width: 70%;"></div>
+                    </div>
+                    <p style="font-size: 0.9rem; color: var(--text-muted);">70% of your 2-hour goal reached.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>

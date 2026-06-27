@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>StudyFlow | Focus Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <div class="logo">StudyFlow</div>
+            <ul>
+                <li><a href="index.html"><i data-lucide="layout-dashboard"></i> Dashboard</a></li>
+                <li><a href="flashcards.html"><i data-lucide="layers"></i> Flashcards</a></li>
+                <li><a href="timer.html" class="active"><i data-lucide="timer"></i> Focus Timer</a></li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <header>
+                <h1>Deep Work</h1>
+                <p>Put your phone away and focus.</p>
+            </header>
+
+            <div class="card timer-container" style="max-width: 500px; margin: 0 auto;">
+                <div class="timer-circle">
+                    <div class="timer-display">25:00</div>
+                </div>
+                <div style="display: flex; gap: 10px; justify-content: center;">
+                    <button class="btn"><i data-lucide="play"></i> Start</button>
+                    <button class="btn" style="background: #e2e8f0; color: #475569;">Reset</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

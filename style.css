@@ -1,0 +1,169 @@
+/* 1. Design Variables - Change these to change the whole app! */
+:root {
+    --primary: #6366f1;       /* Modern Indigo */
+    --primary-hover: #4338ca;
+    --bg-body: #f1f5f9;       /* Soft blue-gray */
+    --bg-card: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --radius: 16px;           /* Smooth rounded corners */
+    --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 2. Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+/* 3. Layout */
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* 4. Sidebar - Elegant & Minimal */
+.sidebar {
+    width: 260px;
+    background: var(--bg-card);
+    padding: 2.5rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -0.5px;
+    margin-bottom: 3rem;
+    padding-left: 1rem;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    padding: 0.8rem 1rem;
+    margin-bottom: 0.5rem;
+    border-radius: 12px;
+    transition: var(--transition);
+}
+
+.sidebar a:hover {
+    background: #f8fafc;
+    color: var(--primary);
+    transform: translateX(5px);
+}
+
+.sidebar a.active {
+    background: var(--primary);
+    color: white;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+/* 5. Main Content Area */
+.content {
+    flex: 1;
+    padding: 4rem;
+    max-width: 1200px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+/* 6. Cards - The "Glass" Look */
+.card {
+    background: var(--bg-card);
+    padding: 2rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    transition: var(--transition);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* 7. Buttons & Inputs */
+.btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn:hover {
+    background: var(--primary-hover);
+    filter: brightness(1.1);
+}
+
+textarea {
+    width: 100%;
+    border: 2px solid #f1f5f9;
+    border-radius: 12px;
+    padding: 1rem;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: var(--transition);
+    margin: 1.5rem 0;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    background: #fff;
+}
+
+/* 8. Specific Components */
+.timer-display {
+    font-size: 5rem;
+    font-weight: 800;
+    color: var(--primary);
+    font-variant-numeric: tabular-nums; /* Prevents numbers from jumping */
+}
+
+.progress-bar-bg {
+    background: #e2e8f0;
+    height: 10px;
+    border-radius: 100px;
+    overflow: hidden;
+    margin: 1rem 0;
+}
+
+.progress-fill {
+    background: linear-gradient(90deg, var(--primary), #818cf8);
+    height: 100%;
+    width: 70%; /* You can change this manually for now */
+}
